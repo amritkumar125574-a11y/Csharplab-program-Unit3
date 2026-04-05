@@ -1,0 +1,7 @@
+D:\Unit3\program17\program17\bin\Debug\program17.exe.config
+D:\Unit3\program17\program17\bin\Debug\program17.exe
+D:\Unit3\program17\program17\bin\Debug\program17.pdb
+D:\Unit3\program17\program17\obj\Debug\program17.csproj.AssemblyReference.cache
+D:\Unit3\program17\program17\obj\Debug\program17.csproj.CoreCompileInputs.cache
+D:\Unit3\program17\program17\obj\Debug\program17.exe
+D:\Unit3\program17\program17\obj\Debug\program17.pdb
