@@ -1,0 +1,7 @@
+D:\Unit3\prog19\prog19\bin\Debug\prog19.exe.config
+D:\Unit3\prog19\prog19\bin\Debug\prog19.exe
+D:\Unit3\prog19\prog19\bin\Debug\prog19.pdb
+D:\Unit3\prog19\prog19\obj\Debug\prog19.csproj.AssemblyReference.cache
+D:\Unit3\prog19\prog19\obj\Debug\prog19.csproj.CoreCompileInputs.cache
+D:\Unit3\prog19\prog19\obj\Debug\prog19.exe
+D:\Unit3\prog19\prog19\obj\Debug\prog19.pdb

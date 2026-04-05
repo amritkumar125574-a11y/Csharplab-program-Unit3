@@ -1,0 +1,7 @@
+D:\Unit3\prog22\prog22\bin\Debug\prog22.exe.config
+D:\Unit3\prog22\prog22\bin\Debug\prog22.exe
+D:\Unit3\prog22\prog22\bin\Debug\prog22.pdb
+D:\Unit3\prog22\prog22\obj\Debug\prog22.csproj.AssemblyReference.cache
+D:\Unit3\prog22\prog22\obj\Debug\prog22.csproj.CoreCompileInputs.cache
+D:\Unit3\prog22\prog22\obj\Debug\prog22.exe
+D:\Unit3\prog22\prog22\obj\Debug\prog22.pdb
