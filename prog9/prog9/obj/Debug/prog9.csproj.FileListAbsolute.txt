@@ -1,0 +1,7 @@
+D:\Practicals\prog9\prog9\bin\Debug\prog9.exe.config
+D:\Practicals\prog9\prog9\bin\Debug\prog9.exe
+D:\Practicals\prog9\prog9\bin\Debug\prog9.pdb
+D:\Practicals\prog9\prog9\obj\Debug\prog9.csproj.AssemblyReference.cache
+D:\Practicals\prog9\prog9\obj\Debug\prog9.csproj.CoreCompileInputs.cache
+D:\Practicals\prog9\prog9\obj\Debug\prog9.exe
+D:\Practicals\prog9\prog9\obj\Debug\prog9.pdb

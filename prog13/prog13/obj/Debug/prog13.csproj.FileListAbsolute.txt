@@ -1,0 +1,7 @@
+D:\Practicals\prog13\prog13\bin\Debug\prog13.exe.config
+D:\Practicals\prog13\prog13\bin\Debug\prog13.exe
+D:\Practicals\prog13\prog13\bin\Debug\prog13.pdb
+D:\Practicals\prog13\prog13\obj\Debug\prog13.csproj.AssemblyReference.cache
+D:\Practicals\prog13\prog13\obj\Debug\prog13.csproj.CoreCompileInputs.cache
+D:\Practicals\prog13\prog13\obj\Debug\prog13.exe
+D:\Practicals\prog13\prog13\obj\Debug\prog13.pdb
